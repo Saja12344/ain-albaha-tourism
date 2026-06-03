@@ -1,0 +1,167 @@
+[
+  {
+    "id": "park-raghadan",
+    "nameAr": "غابة رغدان",
+    "nameEn": "Raghadan Forest"
+  },
+  {
+    "id": "park-hassam",
+    "nameAr": "منتزه الأمير حسام",
+    "nameEn": "Prince Hassam Park"
+  },
+  {
+    "id": "park-sultan",
+    "nameAr": "حديقة الأمير سلطان بن سلمان",
+    "nameEn": "Prince Sultan bin Salman Park"
+  },
+  {
+    "id": "park-lavender",
+    "nameAr": "حديقة اللافندر",
+    "nameEn": "Lavender Park"
+  },
+  {
+    "id": "park-danah",
+    "nameAr": "منتزه الدانة",
+    "nameEn": "Al-Danah Park"
+  },
+  {
+    "id": "park-janabeen",
+    "nameAr": "منتزه سد الجنابين",
+    "nameEn": "Janabeen Dam Park"
+  },
+  {
+    "id": "park-shurooq",
+    "nameAr": "منتزه الشروق",
+    "nameEn": "Al-Shurooq Park"
+  },
+  {
+    "id": "park-khalb",
+    "nameAr": "منتزه الخلب",
+    "nameEn": "Al-Khalb Park"
+  },
+  {
+    "id": "park-khairah",
+    "nameAr": "غابة خيرة",
+    "nameEn": "Khairah Forest"
+  },
+  {
+    "id": "park-waterfalls",
+    "nameAr": "منتزه الشلال",
+    "nameEn": "Waterfalls Park"
+  },
+  {
+    "id": "view-thee-ain",
+    "nameAr": "قرية عين ذي عين الأثرية",
+    "nameEn": "Thee Ain Heritage Village"
+  },
+  {
+    "id": "view-safa",
+    "nameAr": "شلال صفا البراق",
+    "nameEn": "Safa Al-Buraq Waterfall"
+  },
+  {
+    "id": "view-aqiq-dam",
+    "nameAr": "سد وادي العقيق",
+    "nameEn": "Al-Aqiq Valley Dam"
+  },
+  {
+    "id": "heritage-bukhrouch",
+    "nameAr": "قلعة بخروش بن علاس",
+    "nameEn": "Bukhrouch bin Alas Fortress"
+  },
+  {
+    "id": "heritage-awaid",
+    "nameAr": "نزل العائد التراثي",
+    "nameEn": "Al-Awaed Heritage Lodge"
+  },
+  {
+    "id": "heritage-museum",
+    "nameAr": "متحف الأخوين",
+    "nameEn": "Al-Akhawayn Museum"
+  },
+  {
+    "id": "farm-olive",
+    "nameAr": "مزرعة الزيتونة",
+    "nameEn": "Al-Zaytounah Farm"
+  },
+  {
+    "id": "farm-busatin",
+    "nameAr": "مزرعة وأكواخ بساتين اللوز",
+    "nameEn": "Busatin Al-Luz Farm & Cabins"
+  },
+  {
+    "id": "farm-dawsiah",
+    "nameAr": "مزرعة الدوسية",
+    "nameEn": "Al-Dawsiah Farm"
+  },
+  {
+    "id": "farm-bridge",
+    "nameAr": "مزرعة الجسر القريع",
+    "nameEn": "Al-Jisr Al-Qari Farm"
+  },
+  {
+    "id": "cabin-sar",
+    "nameAr": "أكواخ سار الريفية",
+    "nameEn": "Sar Rural Cabins"
+  },
+  {
+    "id": "cabin-busatin",
+    "nameAr": "أكواخ بساتين اللوز",
+    "nameEn": "Busatin Al-Luz Cabins"
+  },
+  {
+    "id": "hotel-national",
+    "nameAr": "فندق المنتزه الوطني",
+    "nameEn": "National Park Hotel"
+  },
+  {
+    "id": "hotel-maswari",
+    "nameAr": "المسواري سويتس",
+    "nameEn": "Al-Maswari Suites"
+  },
+  {
+    "id": "hotel-kardv",
+    "nameAr": "شاليهات كاردڤ",
+    "nameEn": "Kardv Chalets"
+  },
+  {
+    "id": "hotel-badr",
+    "nameAr": "شاليه البدر",
+    "nameEn": "Al-Badr Chalet"
+  },
+  {
+    "id": "cafe-soul",
+    "nameAr": "مطعم وكافيه سول",
+    "nameEn": "Soul Restaurant & Café"
+  },
+  {
+    "id": "cafe-bawro",
+    "nameAr": "كافيه باورو",
+    "nameEn": "Bawro Café"
+  },
+  {
+    "id": "cafe-kalma",
+    "nameAr": "كافيه كالما",
+    "nameEn": "Kalma Café"
+  },
+  {
+    "id": "cafe-boka",
+    "nameAr": "كافيه بوكا دي",
+    "nameEn": "Boka D Café"
+  },
+  {
+    "id": "cafe-8oz",
+    "nameAr": "كافيه 8OZ",
+    "nameEn": "8OZ Café"
+  },
+  {
+    "id": "rest-bustan",
+    "nameAr": "مطعم البستان",
+    "nameEn": "Al-Bustan Restaurant"
+  },
+  {
+    "id": "rest-fifth",
+    "nameAr": "مطعم فيفث سيزون",
+    "nameEn": "Fifth Season Restaurant"
+  }
+]
